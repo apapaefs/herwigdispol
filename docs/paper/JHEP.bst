@@ -343,7 +343,7 @@ FUNCTION {format.eprint}
 FUNCTION {format.eprint.paren}
 { eprint missing$ { "" } { eprint empty$ { "" }
 					 {"[" format.eprint * "]" *}
-			   if$
+    			   if$
 			  }
   if$
 }

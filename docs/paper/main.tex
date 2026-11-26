@@ -58,9 +58,9 @@ MCnet-26-17
 
 Polarized deep-inelastic scattering (DIS) remains one of the cleanest ways of probing how the spin of a hadron is assembled from its partonic degrees of freedom. The upcoming Electron-Ion Collider (EIC) will bring polarized lepton and hadron beams into a kinematic regime with both high luminosity and a broad reach in $x$ and $Q^2$, allowing helicity-dependent dynamics to be studied with differential final-state information. Such measurements are expected to sharpen constraints on polarized parton distributions~\cite{Accardi:2012qut,AbdulKhalek:2021gbh}. To make full use of this programme, theory predictions must go beyond inclusive structure functions and retain the correlations among kinematics, flavour, and spin that are present in the hadronic final state.
 
-The theoretical description of DIS has a long history. Building on the parton model and the QCD evolution equations~\cite{Altarelli:1977zs}, complete next-to-leading-order (NLO) calculations for unpolarized DIS were already available by the late 1970s~\cite{Bardeen:1978yd}. Over the following decades this programme was extended to next-to-next-to-leading order (NNLO) with the computation of the exact three-loop splitting functions~\cite{Moch:2004pa,Vogt:2004mw}, establishing DIS as one of the primary benchmark processes for precision PDF determinations. The treatment of the polarized process followed a parallel development, though with a significant time lag: NLO helicity-dependent radiative corrections and splitting functions were worked out in the mid-1990s~\cite{Zijlstra:1993sh,Mertig:1995ny,Vogelsang:1996im}. At NNLO, the main three-loop helicity-dependent splitting functions for singlet evolution and helicity-sum non-singlet combinations were obtained in Ref.~\cite{Moch:2014sna}. The additional non-singlet quark-antiquark-difference anomalous dimension relevant for polarized charged-current combinations was obtained in Ref.~\cite{Blumlein:2021enk} and corrected in its erratum~\cite{Blumlein:2026erratum}, with an independent recalculation reported in Ref.~\cite{Behring:2025avs}. The massless three-loop Wilson coefficients for $F_2$, $F_L$, $xF_3$ and $g_1$ were calculated in Ref.~\cite{Blumlein:2022gpp}, and the full set of inclusive polarized DIS structure functions at NNLO was subsequently presented in Ref.~\cite{Borsa:2022irn}. At the differential fixed-order level, parton-level tools such as \textsc{DISENT} supplied NLO benchmarks for unpolarized DIS jet observables~\cite{Catani:1996vz}. The polarized \POLDIS\ calculations, used in the present article as comparison benchmarks, extend this class of predictions to NLO dijet and NNLO inclusive-jet production, including EIC kinematics and neutral- and charged-current channels~\cite{Borsa:2020polarizedjets,Borsa:2022nnlojets}.
+The theoretical description of DIS has a long history. Building on the parton model and the QCD evolution equations~\cite{Altarelli:1977zs}, complete next-to-leading-order (NLO) calculations for unpolarized DIS were already available by the late 1970s~\cite{Bardeen:1978yd}. Over the following decades this programme was extended to next-to-next-to-leading order (NNLO) with the computation of the exact three-loop splitting functions~\cite{Moch:2004pa,Vogt:2004mw}, establishing DIS as one of the primary benchmark processes for precision PDF determinations. The treatment of the polarized process followed a parallel development, though with a significant time lag: NLO helicity-dependent radiative corrections and splitting functions were worked out in the mid-1990s~\cite{Zijlstra:1993sh,Mertig:1995ny,Vogelsang:1996im}. At NNLO, the main three-loop helicity-dependent splitting functions for singlet evolution and helicity-sum non-singlet combinations were obtained in Ref.~\cite{Moch:2014sna}. The additional non-singlet quark-antiquark-difference anomalous dimension relevant for polarized charged-current combinations was obtained in Ref.~\cite{Blumlein:2021enk}. Its corrected expression was given in the erratum~\cite{Blumlein:2026erratum} to the polarized-singlet calculation of Ref.~\cite{Blumlein:2021ryt}, with an independent recalculation reported in Ref.~\cite{Behring:2025avs}. The massless three-loop Wilson coefficients for $F_2$, $F_L$, $xF_3$ and $g_1$ were calculated in Ref.~\cite{Blumlein:2022gpp}, and the full set of inclusive polarized DIS structure functions at NNLO was subsequently presented in Ref.~\cite{Borsa:2022irn}. At the differential fixed-order level, parton-level tools such as \textsc{DISENT} supplied NLO benchmarks for unpolarized DIS jet observables~\cite{Catani:1996vz}. The polarized \POLDIS\ calculations, used in the present article as comparison benchmarks, extend this class of predictions to NLO dijet and NNLO inclusive-jet production, including EIC kinematics and neutral- and charged-current channels~\cite{Borsa:2020polarizedjets,Borsa:2022nnlojets}.
 
-The phenomenological emphasis has meanwhile moved from inclusive calculations towards fully differential event generation. Complete-event DIS simulations have long been available through process-specific Monte Carlo programs, including \textsc{PEPSI} for polarized leptoproduction~\cite{Mankiewicz:1991jc}, \textsc{LEPTO}~\cite{Ingelman:1996mq}, and \textsc{DJANGO6}/\textsc{DJANGOH}, which combine electroweak and QED radiative corrections with \textsc{LEPTO} hadronic final states and have also been used for polarized EIC studies~\cite{Charchula:1994kf,Aschenauer:2013iia}. The development of matching between NLO calculations and the parton shower (PS), conventionally denoted NLO+PS matching, made it possible to retain this event-level description while improving the perturbative accuracy of the hard process. The general MC@NLO and POWHEG formalisms provide standard frameworks for matching NLO QCD calculations to parton showers~\cite{Frixione:2002ik,Nason:2004rx,Frixione:2007vw}. In DIS, matched and merged developments include the \textsc{Sherpa} implementation with multi-leg matrix-element merging~\cite{Carli:2009cg}, the automated POWHEG implementation in \textsc{Sherpa}, for which deep-inelastic lepton-hadron scattering was one of the validation processes~\cite{Hoche:2010kg}, and the POWHEG treatment in \Herwig~\cite{DErrico:2011wfa}. Subsequent work reached NNLO+PS accuracy for hadronic final states in DIS using \textsc{Sherpa}~\cite{Hoche:2018suf} and provided NLO+PS \textsc{Sherpa} predictions in event-shape studies of neutral-current DIS~\cite{Knobbe:2023jth}. More recent developments include dedicated POWHEG BOX generators for neutral- and charged-current DIS~\cite{Banfi:2023dis}, for polarized DIS~\cite{Borsa:2024rmh}, for lepton-hadron DIS with mass effects~\cite{Buonocore:2024pdv}, and for neutrino-induced DIS~\cite{FerrarioRavasio:2024disnu}. Further work has provided MEPS@NLO merging for neutral- and charged-current DIS at the EIC~\cite{Meinzinger:2025dis}, multi-jet merging in \textsc{Pythia}~8/\textsc{Vincia}~\cite{Helenius:2024disjets}, and a multiplicative matching strategy for unpolarized neutral-current DIS in \textsc{Pythia}~8~\cite{Helenius:2026pym}.
+The phenomenological emphasis has meanwhile moved from inclusive calculations towards fully differential event generation. Complete-event DIS simulations have long been available through process-specific Monte Carlo programs, including \textsc{PEPSI} for polarized leptoproduction~\cite{Mankiewicz:1991jc}, \textsc{LEPTO}~\cite{Ingelman:1996mq}, and \textsc{DJANGO6}/\textsc{DJANGOH}, which combine electroweak and QED radiative corrections with \textsc{LEPTO} hadronic final states and have also been used for polarized EIC studies~\cite{Charchula:1994kf,Aschenauer:2013iia}. The development of matching between NLO calculations and the parton shower (PS), conventionally denoted NLO+PS matching, made it possible to retain this event-level description while improving the perturbative accuracy of the hard process. The general MC@NLO and POWHEG formalisms provide standard frameworks for matching NLO QCD calculations to parton showers~\cite{Frixione:2002ik,Nason:2004rx,Frixione:2007vw}. The POWHEG BOX provides a general implementation of the POWHEG method~\cite{Alioli:2010xd}. In DIS, matched and merged developments include the \textsc{Sherpa} implementation with multi-leg matrix-element merging~\cite{Carli:2009cg}, the automated POWHEG implementation in \textsc{Sherpa}, for which deep-inelastic lepton-hadron scattering was one of the validation processes~\cite{Hoche:2010kg}, and the POWHEG treatment in \Herwig~\cite{DErrico:2011wfa}. Subsequent work reached NNLO+PS accuracy for hadronic final states in DIS using \textsc{Sherpa}~\cite{Hoche:2018suf} and provided NLO+PS \textsc{Sherpa} predictions in event-shape studies of neutral-current DIS~\cite{Knobbe:2023jth}. More recent developments include dedicated POWHEG BOX generators for neutral- and charged-current DIS~\cite{Banfi:2023dis}, for polarized DIS~\cite{Borsa:2024rmh}, for lepton-hadron DIS with mass effects~\cite{Buonocore:2024pdv}, and for neutrino-induced DIS~\cite{FerrarioRavasio:2024disnu}. Further work has provided MEPS@NLO merging for neutral- and charged-current DIS at the EIC~\cite{Meinzinger:2025dis}, multi-jet merging in \textsc{Pythia}~8/\textsc{Vincia}~\cite{Helenius:2024disjets}, and a multiplicative matching strategy for unpolarized neutral-current DIS in \textsc{Pythia}~8~\cite{Helenius:2026pym}.
 
 Within this broader programme, general-purpose Monte Carlo event generators provide the framework in which perturbative calculations are combined with parton showers, hadronization, and decays to produce realistic event simulations. \Herwig\ brings these ingredients together within a unified simulation framework~\cite{Bahr:2008pv,Gieseke:2011na,Arnold:2012fq,Bellm:2013hwb,Bellm:2015jjp,Bellm:2017bvx,Bellm:2019zci,Bewick:2023tfi,Bellm:2025pcw}, and already incorporates matching to higher-order corrections as well as a dedicated spin-correlation algorithm for propagating polarization information through showering and decays~\cite{Richardson:2018pvo}. An NLO-matched treatment of unpolarized DIS was incorporated in an earlier version of \Herwig~\cite{DErrico:2011wfa} via the POWHEG method. The corresponding polarized treatment has not previously been available in \Herwig. This includes both the initialization of the shower with the spin-density matrix of the polarized DIS hard process and the further propagation of the spin information of an accepted real-emission configuration.
 
@@ -170,7 +170,7 @@ where $A$ is azimuthally independent and contributes only for polarized hadrons,
 The values of $A$, $B$, and $C$ are given in Tables~\ref{tab:branch1} and~\ref{tab:branch2}, where the unit-trace condition for both $H_i$ and $D$ has been used to simplify the expressions.
 
 The azimuthal dependence of $B$ and $C$ is proportional to $e^{\pm 2 i\phi}$ and therefore averages to zero upon integration over the full azimuth.
-In the present study we restrict attention to longitudinal beam polarization, for which $H_{i+-}=H_{i-+}=0$ for all parton species. In particular, $H_{g\pm\mp}=0$ for spin-$\frac12$ hadrons. The off-diagonal terms therefore do not contribute in the present context. Extending the framework to transverse polarization would require transversity PDFs in the quark channels together with a dedicated rederivation of the corresponding hard and collinear spin structures in a transverse-spin basis. For a spin-$\frac12$ hadron there is no leading-twist gluon transversity, since the corresponding gluonic operator carries two units of helicity flip and therefore requires a target with spin $J\ge 1$~\cite{Jaffe:1989xy,Kumano:2019igu}. We nevertheless retain the off-diagonal terms in the notation, since they would contribute for transversely polarized hadrons or polarized resolved-photon processes.
+In the present study we restrict attention to longitudinal beam polarization, for which $H_{i+-}=H_{i-+}=0$ for all parton species. In particular, $H_{g\pm\mp}=0$ for spin-$\frac12$ hadrons. The terms proportional to $H_{i+-}$ or $H_{i-+}$ therefore vanish. Off-diagonal elements of the decay matrix $D$ can still contribute through $B$. Extending the framework to transverse polarization would require transversity PDFs in the quark channels together with a dedicated rederivation of the corresponding hard and collinear spin structures in a transverse-spin basis. For a spin-$\frac12$ hadron there is no leading-twist gluon transversity, since the corresponding gluonic operator carries two units of helicity flip and therefore requires a target with spin $J\ge 1$~\cite{Jaffe:1989xy,Kumano:2019igu}. We nevertheless retain the off-diagonal terms in the notation, since they would contribute for transversely polarized hadrons or polarized resolved-photon processes.
 \begin{table}
   \begin{center}
     \begin{tabular}{|c|c|}
@@ -365,7 +365,7 @@ We first define the momentum fractions
 \begin{align}\label{eq:xi}
 x_i \equiv \frac{ 2 \ldot{p_i}{q} } {\ldot{q}{q}}\;,
 \end{align}
-with $x_1 \leq -1$ and $x_2 \leq 1$, where the equalities are reached only at the Born level. In the real-emission region $x_1<-1$ and $x_2<1$, and $x_2$ may also change sign. Throughout, $x_B = Q^2/(2\ldot{P}{q})$ denotes the Bjorken scaling variable and $y_B = \ldot{P}{q}/\ldot{P}{q_1}$ the DIS inelasticity, where $P$ and $q_1$ are the incoming hadron and lepton momenta, respectively.
+with $x_1 \leq -1$ and $x_2 \leq 1$, with both equalities at the Born point. The collinear boundary $z_p=1$ also gives $x_2=1$ at fixed $x_p<1$. In the real-emission region $x_1<-1$ and $x_2<1$, and $x_2$ may also change sign. Throughout, $x_B = Q^2/(2\ldot{P}{q})$ denotes the Bjorken scaling variable and $y_B = \ldot{P}{q}/\ldot{P}{q_1}$ the DIS inelasticity, where $P$ and $q_1$ are the incoming hadron and lepton momenta, respectively.
 In terms of these, we introduce the auxiliary vectors
 \begin{align}
   r_1       &\equiv          - p_1/x_1,\\
@@ -380,12 +380,12 @@ These vectors allow the matrix elements to be cast in a factorized form. Momentu
       u(\alpha p) &\cong \sqrt\alpha\,u(p)\qquad (\alpha>0), \\
       (\slsh p_1 - \slsh p_3) \slsh p_2 &= \left(\slsh p_1 - \slsh p_3 - \slsh p_2 + \frac{\slsh p_2 }{x_2} \right) \slsh p_2\\
       &= \left(-\slsh q + \frac{\slsh p_2}{x_2}\right)\slsh p_2
-      = \slashed{\bar{r}_1} \slsh p_2 = u_\lambda(\bar{r}_1)\, \bar{u}_\lambda(\bar{r}_1)\, \slsh p_2\;,\\
+      = \slashed{\bar{r}_1} \slsh p_2 = \sum_h u_h(\bar{r}_1)\,\bar{u}_h(\bar{r}_1)\,\slsh p_2\;,\\
       \slsh p_1 (\slsh p_2 + \slsh p_3) &= \slsh p_1 \left( \slsh p_2 + \slsh p_3 - \slsh p_1 - \frac{\slsh p_1 }{ x_1 } \right) \\
       &= \slsh p_1 \left(\slsh q - \frac{\slsh p_1}{x_1}\right) =\slsh p_1 \slashed{\bar{r}_2} \\
-      &= \slsh p_1\, u_\lambda(\bar{r}_2)\, \bar{u}_\lambda(\bar{r}_2)\;,
+      &= \slsh p_1\sum_h u_h(\bar{r}_2)\,\bar{u}_h(\bar{r}_2)\;,
 \end{align}
-where $\cong$ denotes equality up to an overall complex phase that cancels in $|\mathcal{M}|^2$. For the crossed initial-state factor with $x_1<0$, the spinor rescaling is understood through its crossed analytic continuation. We therefore write the modulus explicitly as $\sqrt{|x_1|}$ and absorb the associated phase into the coefficient $C^-$. The same convention is used for the $x_2$ rescaling in the real-emission region where $x_2$ changes sign: the factor $\sqrt{x_2}$ below is literal in the positive-$x_2$ sector and otherwise denotes the corresponding analytically continued spinor rescaling. The associated phases drop out of the squared coefficients, so the kernels depend only on $x_1^2$ and $x_2^2$. Inserting these into the matrix elements we obtain
+where $\cong$ denotes equality up to an overall complex phase that cancels in $|\mathcal{M}|^2$. The completeness sums run over both helicities. Chirality conservation selects one term when the identity is inserted into a fixed-helicity amplitude. Since $p_1=(-x_1)r_1$ with $-x_1>0$, the incoming spinor rescales by $\sqrt{-x_1}$. For $x_2<0$ we use the crossed continuation of the mapped spinors. Overall spinor phases drop out of the squared amplitudes. Inserting these into the matrix elements we obtain
 \begin{align}
   \mathcal{M}_3^+ &\cong g_sN\sqrt{x_2}\;\bar{u}_\lambda(r_2)
     \omega^\mu u_\lambda(\bar{r}_1)\bar{u}_\lambda(\bar{r}_1)\slsh p_2
@@ -394,12 +394,12 @@ where $\cong$ denotes equality up to an overall complex phase that cancels in $|
   C^+ &= g_sN\sqrt{x_2}\;\bar{u}_\lambda(\bar{r}_1)
     \slsh p_2u_\lambda(p_1)\;, \\
   \mathcal{M}_3^- &\cong C^-\widetilde{\mathcal{M}}_2(r_1,\bar{r}_2)\,T^a_{ij} ,\\
-  C^- &= g_sN\sqrt{|x_1|}\,e^{i\varphi_1}\;\bar{u}_\lambda(p_2)
+  C^- &= g_sN\sqrt{-x_1}\;\bar{u}_\lambda(p_2)
     \slsh p_1u_\lambda(\bar{r}_2)\;,
 \end{align}
 where $\widetilde{\mathcal{M}}_2(q_1,q_2)=\bar{u}_\lambda(q_2) \omega^\mu u_\lambda(q_1)
  J_\mu(q)$ is the colour-stripped Born matrix element for the current to scatter
- an incoming quark $q_1$ to an outgoing quark $q_2$, and $e^{i\varphi_1}$ denotes the crossing phase associated with $x_1<0$. The real-emission colour factor $T^a_{ij}$ is kept outside $\widetilde{\mathcal{M}}_2$ and yields the overall $C_F$ only after the colour trace in the squared matrix element. Finally, using the relation\footnote{See, e.g., Ref.\,\cite{DeCausmaecker:1981jtq}.}
+ an incoming quark $q_1$ to an outgoing quark $q_2$. The real-emission colour factor $T^a_{ij}$ is kept outside $\widetilde{\mathcal{M}}_2$ and yields the overall $C_F$ only after the colour trace in the squared matrix element. Finally, using the relation\footnote{See, e.g., Ref.\,\cite{DeCausmaecker:1981jtq}.}
 \begin{align}
 u_\pm(p) \bar{u}_\pm(p) = \half (1 \pm \gamma^5)\,\slsh p\;,
 \end{align}
@@ -436,7 +436,7 @@ With these kinematics, the leading-order cross section takes the form\footnote{A
   &\equiv \mathrm{d} \Gamma_2 |\widetilde{\mathcal{M}}_2(\tilde{p}_1,\tilde{p}_2)|^2\;.
 \end{align}
 Here $\mathrm{d}\Gamma_2$ is a compact shorthand for the Born-level flux, PDF, and phase-space measure appearing in the first line, rather than a pure invariant phase-space element alone. We use $\varphi$ for the azimuthal orientation of the Born or underlying-Born DIS scattering plane in the Breit frame and $\phi$ for the real-emission radiation azimuth, reserving $\Phi$ for phase-space measures and phase-space points.
-The real-emission cross section is
+The unpolarized squared amplitudes in these cross sections include the helicity sums. The prefactors include the initial spin average of $1/4$. We write the real-emission amplitude with its colour generator stripped off and display the resulting colour factor $C_F$ explicitly,
 \begin{align}
   \mathrm{d}\sigma_3 &= \frac{C_F}{128(2\pi)^3}\;\frac{1}{s^2x_B^2}
     f_q(-x_B x_1,Q^2)
@@ -561,7 +561,7 @@ with the propagator ratio $\kappa_Z=\frac{Q^2}{(Q^2+m^2_Z)}$, where $m_Z$ is the
   \qquad
   \chi_{ZZ}(Q^2)=\frac{Q^4}{(Q^2+m_Z^2)^2+m_Z^2\Gamma_Z^2}
 \end{equation}
-are used instead.\footnote{For spacelike momentum transfer the propagator cannot resonate, so the width term is formally a higher-order effect. It is retained here for definiteness, and shifts the $Z$-exchange contributions only at the sub-permille level.} With the present conventions for $C_{V,i}$ and $C_{A,i}$, the exact-width result is obtained algebraically by replacing every interference-term factor $\kappa_Z$ by $\chi_{\gamma Z}(Q^2)$ and every pure-$Z$ factor $\kappa_Z^2$ by $\chi_{ZZ}(Q^2)$, without introducing any additional powers of $\sin\theta_W\cos\theta_W$. A similar treatment of the finite-width effect follows for the charged-current case.
+are used instead.\footnote{For spacelike momentum transfer the propagator cannot resonate, so the width term is formally a higher-order effect. We include this term in the calculation. It shifts the $Z$-exchange contributions only at the sub-permille level.} With the present conventions for $C_{V,i}$ and $C_{A,i}$, the exact-width result is obtained algebraically by replacing every interference-term factor $\kappa_Z$ by $\chi_{\gamma Z}(Q^2)$ and every pure-$Z$ factor $\kappa_Z^2$ by $\chi_{ZZ}(Q^2)$, without introducing any additional powers of $\sin\theta_W\cos\theta_W$. A similar treatment of the finite-width effect follows for the charged-current case.
 
 \paragraph{Polarized case.}
 So far we have worked with unpolarized incoming partons. The same procedure applies to definite-helicity incoming partons with polarizations $P_\ell, P_q=\pm 1$, yielding $\mathrm{d} \sigma_3^{P_\ell,P_q}$ with $\mathrm{d}\sigma_2^{P_\ell,P_q}$ appearing in Eq.~\eqref{eq:QCDC3}. The same functional form for $R_2$ arises as in Eq.~\eqref{eq:R2expression}. We evaluated the relevant amplitudes using the \texttt{FeynCalc} package~\cite{Mertig:1990an,Shtabovenko:2016sxi,Shtabovenko:2020gxv,Shtabovenko:2023idz}, which gives, for the full neutral-current case,
@@ -599,9 +599,9 @@ The boson-gluon fusion matrix element (Fig.~\ref{fig:realemissionBGF}) can be re
   \mathcal{M}_3(\lambda,\rho) = ig_s\bar{u}_\lambda(p_2)
   \left[\slsh\epsilon_\rho(p_1)\frac{-(\slsh p_2-\slsh p_1)}{-2\ldot{p_1}{p_2}}
         \omega^\mu+\omega^\mu\frac{ (\slsh p_3-\slsh p_1)}{-2\ldot{p_1}{p_3}}
-        \slsh\epsilon_\rho(p_1)\right]v_\lambda(p_3)J_\mu(q)\,T^a_{ij}\;,
+        \slsh\epsilon_\rho(p_1)\right]v_{-\lambda}(p_3)J_\mu(q)\,T^a_{ij}\;,
 \end{equation}
-where $p_1$ denotes the incoming gluon momentum and $p_2$, $p_3$ are the momenta of the outgoing quark and antiquark, respectively. For the crossed-spinor manipulations used below, the outgoing antiquark is represented as an incoming quark line of momentum $-p_3$. Equivalently, the algebra is written in terms of the crossed spinor chain with $u_\lambda(p_3)$, and the corresponding crossing phase is absorbed into the scalar coefficients $C^\pm$. The auxiliary vectors are
+where $p_1$ denotes the incoming gluon momentum and $p_2$, $p_3$ are the momenta of the outgoing quark and antiquark, respectively. The subscripts on $u$ and $v$ denote physical helicities, which are opposite for the massless outgoing quark and antiquark. For the crossed-spinor manipulations used below, the outgoing antiquark is represented as an incoming quark line of momentum $-p_3$. Equivalently, the algebra is written in terms of the crossed spinor chain with $u_\lambda(p_3)$, and the corresponding crossing phase is absorbed into the scalar coefficients $C^\pm$. The auxiliary vectors are
 \begin{align}
 \label{minus}
   r_3       &\equiv - p_3/x_3\;,\\
@@ -618,13 +618,13 @@ or equivalently $q=p_2+p_3-p_1$, so the combinations $-p_3+p_1-p_2$ and $p_2-p_1
 \begin{align}
       (\slsh p_1 - \slsh p_3) \slsh p_2 &= \left(-\slsh p_3 + \slsh p_1 - \slsh p_2 + \frac{\slsh p_2 }{x_2} \right) \slsh p_2\\
       &= \left(-\slsh q + \frac{\slsh p_2}{x_2}\right)\slsh p_2
-      = \slashed{\bar{r}_3} \slsh p_2 = u_\lambda(\bar{r}_3)\, \bar{u}_\lambda(\bar{r}_3)\, \slsh p_2\;,\\
+      = \slashed{\bar{r}_3} \slsh p_2 = \sum_h u_h(\bar{r}_3)\,\bar{u}_h(\bar{r}_3)\,\slsh p_2\;,\\
       \slsh p_3 (\slsh p_2 - \slsh p_1) &= \slsh p_3 \left( \slsh p_2 - \slsh p_1 - \slsh p_3 - \frac{\slsh p_3 }{ x_3 } \right) \\
       &= \slsh p_3 \left(\slsh q - 2\slsh p_3 - \frac{\slsh p_3}{x_3}\right)
       = \slsh p_3 \left(\slsh q - \frac{\slsh p_3}{x_3}\right) =\slsh p_3 \slashed{\bar{r}_2} \\
-      &= \slsh p_3\, u_\lambda(\bar{r}_2)\, \bar{u}_\lambda(\bar{r}_2)\;,
+      &= \slsh p_3\sum_h u_h(\bar{r}_2)\,\bar{u}_h(\bar{r}_2)\;,
 \end{align}
-where, in the second line, the term proportional to $\slsh p_3^2$ vanishes because $p_3^2=0$. As in the QCDC case, the crossed spinor rescaling for the antiquark channel is understood via analytic continuation when $x_3<0$. We therefore write the modulus explicitly and absorb the associated phase into $C^-$. This leads to
+Terms proportional to $\slsh p_3^2$ vanish because $p_3^2=0$. The relation $p_3=(-x_3)r_3$ gives a positive rescaling for $x_3<0$ and requires analytic continuation for $x_3>0$. We write the magnitude of the spinor factor as $\sqrt{|x_3|}$ and include the phase from the spinor and external-antiquark crossing conventions in $C^-$. This gives
 \begin{align}
   \mathcal{M}_3^+ &\cong g_sN\sqrt{x_2}\;\bar{u}_\lambda(r_2)
     \omega^\mu u_\lambda(\bar{r}_3)\bar{u}_\lambda(\bar{r}_3)\slsh p_2
@@ -634,7 +634,7 @@ where, in the second line, the term proportional to $\slsh p_3^2$ vanishes becau
     \slsh p_2 u_\lambda(p_3)\;, \\
   \mathcal{M}_3^- &\cong C^-\widetilde{\mathcal{M}}_2(r_3,\bar{r}_2)\,T^a_{ij} ,\\
   C^- &= g_sN\sqrt{|x_3|}\,e^{i\varphi_3}\;\bar{u}_\lambda(p_2)
-    \slsh p_1u_\lambda(\bar{r}_2)\;.
+    \slsh p_3 u_\lambda(\bar{r}_2)\;.
 \end{align}
 Here $x_3$ refers to the outgoing antiquark, in contrast to the QCDC case where it labels the gluon, and the phase $e^{i\varphi_3}$ drops out of $|C^-|^2$. We obtain
 \begin{align}
@@ -711,21 +711,23 @@ and rewrite the cross section as
 \end{align}
 where $\mathrm{d}\sigma_3^{(q)}$ is attached to the quark-initiated underlying Born configuration and $\mathrm{d}\sigma_3^{(\bar q)}$ to the charge-conjugate antiquark one~\cite{Seymour:1994we,Seymour:1994ti}. The same kernel braces therefore appear in both channels. Only the endpoint factor and the associated underlying Born flavour assignment differ.
 
-The final expression for $R_2$ is as for the QCD Compton case, but with the substitution $P_q \rightarrow P_g$ in the polarized analysing power, where $P_g(x)=P_z\,\Delta f_g(x)/f_g(x)$ denotes the longitudinal gluon polarization induced by the polarized hadron. This follows from the CALKUL decomposition~\cite{DeCausmaecker:1981jtq}: for each gluon helicity $\lambda_g$, chirality conservation along the massless quark propagator selects a unique quark helicity at the electroweak vertex, and QCD parity invariance ensures that the two gluon helicities contribute with equal weight. For massless quarks, the net effect in the CALKUL factorized analysing-power numerator is that the effective quark polarization at the DIS vertex equals the gluon polarization, $P_q^{\mathrm{eff}}=P_g$. This statement refers to the analysing power entering the factorized kernels, in which the $z_p$ dependence of the polarization transfer is carried by the prefactors; it should not be confused with the collinear polarization-transfer ratio $\Delta P_{qg}(z)/P_{qg}(z)$, which emerges only after azimuthal averaging in the collinear limit.
+For a fixed ordering of the outgoing quark and antiquark, the two CALKUL terms select opposite quark helicities at a given incoming gluon helicity. The $R_2$ branch therefore uses the effective polarization $+P_g$ and the $R_3$ branch uses $-P_g$, where $P_g(x)=P_z\,\Delta f_g(x)/f_g(x)$. The relative kinematic weights of the two branches give the usual $\Delta P_{qg}/P_{qg}$ polarization transfer in the collinear limit.
 
 $R_3$ is given by
 \begin{align}\label{eq:R3expression}
 R_3 = \frac{\cos^2\theta_3-\mathcal{A}\cos\theta_3\left(\ell+\sqrt{\ell^2-1}\sin\theta_3\cos\phi\right)+\left(\ell+\sqrt{\ell^2-1}\sin\theta_3\cos\phi\right)^2}{1+\mathcal{A}\ell+\ell^2}\;,
 \end{align}
-where $\cos\theta_3 = x_3 / \sqrt{x_3^2 + x_\perp^2}$ and $\mathcal{A}$ is the unpolarized analysing power of Eq.~\eqref{eq:Aunpol}. For polarized beams, the $R_3$ analysing power is evaluated with the charge-conjugate incoming and outgoing Born-parton labels and with the substitution $P_q \rightarrow - P_g$. The two BGF limits are therefore treated as
+where $\cos\theta_3 = x_3 / \sqrt{x_3^2 + x_\perp^2}$ and $\mathcal{A}$ is the unpolarized analysing power of Eq.~\eqref{eq:Aunpol}. The explicit minus sign multiplying $\mathcal A\cos\theta_3$ already accounts for the reversal of the fermion line in these angular variables. For a given underlying Born flavour, let $D_\pm,N_\pm$ denote its Born coefficients with the lepton state held fixed and parton polarization $\pm P_g$. Writing $c_i=\cos\theta_i$, $t_2=\ell-\sqrt{\ell^2-1}\sin\theta_2\cos\phi$ and $t_3=\ell+\sqrt{\ell^2-1}\sin\theta_3\cos\phi$, the polarized ratios are
 \begin{equation}
-  R_2:\ \mathcal{A}_{R_2}=\mathcal{A}^{NC}(q_{\rm Born},+P_g)\,,
-  \qquad
-  R_3:\ \mathcal{A}_{R_3}=\mathcal{A}^{NC}(q_{\rm Born}^{\rm conj},-P_g)\,,
+  \begin{aligned}
+    R_2 &= \frac{D_+(c_2^2+t_2^2)+N_+c_2t_2}{\Sigma_B},\\
+    R_3 &= \frac{D_-(c_3^2+t_3^2)-N_-c_3t_3}{\Sigma_B}.
+  \end{aligned}
+  \label{eq:bgf-mapped-polarizations}
 \end{equation}
-where $q_{\rm Born}^{\rm conj}$ denotes the charge-conjugate of the Born quark flavour. In the photon-only limit this reduces to $\mathcal{A}_{R_2}=2P_\ell P_g$ and $\mathcal{A}_{R_3}=-2P_\ell P_g$. For $\gamma+Z$ or $Z$ exchange, the charge-conjugated flavour labels are kept when evaluating Eqs.~\eqref{eq:APol} and~\eqref{eq:NDsA}-\eqref{eq:NDsAFinal}. In the full neutral-current case the same mapped polarizations also enter the parity-even denominators inside the Born-matrix-element ratios defining $R_2$ and $R_3$, so the shorthand in Eq.~\eqref{eq:R3expression} changes the full ratio, not only the numerator analysing power.
+Both numerators use the same underlying Born flavour, and $\Sigma_B$ is evaluated at the original Born point. The corresponding analysing powers are $\mathcal A_{R_2}=N_+/D_+$ and $\mathcal A_{R_3}=N_-/D_-$ whenever the respective chiral weights are nonzero. For photon exchange $\mathcal A_{R_2}=2P_\ell P_g$ and $\mathcal A_{R_3}=-2P_\ell P_g$. For $e^-q$ charged-current scattering both analysing powers are $+2$ for an allowed helicity configuration, with the different chiral weights carried by $D$.
 
-The real-emission contributions derived here contain soft and collinear singularities. We combine them with the virtual corrections and collinear counterterms in the next subsection, obtaining the finite ingredients used in the POWHEG calculation.
+The QCD Compton channel contains soft and collinear singularities, and the boson-gluon fusion channel contains initial-state collinear singularities. We combine them with the virtual corrections and collinear counterterms in the next subsection, obtaining the finite ingredients used in the POWHEG calculation.
 
 \subsection{Virtual Contribution and Collinear Remainders}
 \label{sec:virt-coll-pol}
@@ -898,7 +900,7 @@ where
 \begin{equation}
   \mathcal{A}_{\text{born}}\equiv \frac{N_B}{D_B}\,.
 \end{equation}
-For pure photon exchange this reduces to the usual single-projector form, with $\mathcal{A}_{\text{born}}=2P_\ell P_q$ and $\Sigma_B=D_0(1+\mathcal{A}_{\text{born}}\,\ell+\ell^2)$. For full neutral-current DIS this rewriting remains valid for the Born denominator, but the separate parity-even and parity-odd structures must still be retained in the exact collinear projector decomposition below.
+For pure photon exchange this reduces to the usual single-projector form, with $\mathcal{A}_{\text{born}}=2P_\ell P_q$ and $\Sigma_B=D_0(1+\mathcal{A}_{\text{born}}\,\ell+\ell^2)$. For full neutral-current DIS this rewriting remains valid for the Born denominator, but the exact collinear projectors below require separate parity-even and parity-odd structures.
 
 We therefore project the quark and gluon collinear terms onto the exact Born structures.  Defining
 \begin{equation}
@@ -997,11 +999,11 @@ Equivalently,
        {1+\mathcal{A}_{\text{born}}\ell+\ell^2}\,.
   \label{eq:realq-ratio}
 \end{equation}
-For photon exchange, $D_m=D_B$ and Eq.~\eqref{eq:realq-ratio} reduces to the familiar form used in the unpolarized treatment of Ref.~\cite{DErrico:2011wfa}.
+For photon exchange $D_m=D_B$. With unpolarized beams Eq.~\eqref{eq:realq-ratio} then reproduces the result of Ref.~\cite{DErrico:2011wfa}.
 
 For BGF ($g\to q\bar q$), the exact real-emission matrix element still factorizes onto two collinear limits, $R_2$ and $R_3$, with charge-conjugate Born labels for the antiquark channel.  In the integrated NLO weight, we obtain the finite gluon remainder by integrating the subtracted BGF real-emission kernel over the unresolved variables. The result can then be organized in the same exact basis as the collinear counterterm: the charge-conjugate $R_2/R_3$ contributions cancel in the parity-odd spin-independent channel, while the parity-even spin-dependent gluon channel is absent for massless light quarks.  Only the spin-independent parity-even and spin-dependent parity-odd structures therefore survive.
 
-Accordingly, the finite BGF remainder is written with the same exact gluon-projector split as the collinear term,
+For a fixed underlying Born flavour the finite BGF remainder takes the form
 \begin{equation}
   \mathcal{R}_{\text{BGF}}
   =
@@ -1020,12 +1022,12 @@ where
 \begin{equation}
   \mathcal{R}_{\text{BGF}}^{p}
   =
-  -2\,\frac{T_R}{x_p}\,P_z\,\frac{\Delta f_g(x_B/x_p)}{f_q(x_B)}
+  -\frac{T_R}{x_p}\,P_z\,\frac{\Delta f_g(x_B/x_p)}{f_q(x_B)}
   \bigl(2x_p-1\bigr)\,.
   \label{eq:realg-pol}
 \end{equation}
 \noindent
-The factor of $2$ in Eq.~\eqref{eq:realg-pol} refers to the combined odd remainder of the charge-conjugate $R_2+R_3$ pair before the underlying-Born split of Eq.~\eqref{eq:zp-partfrac} is applied. For a fixed underlying Born flavour, the $1/(1-z_p)$ and $1/z_p$ branches are assigned to the quark and antiquark channels separately, so each channel receives one half of this odd remainder. The single-channel gluon kernels are therefore
+Equation~\eqref{eq:realg-pol} gives the contribution for one underlying Born flavour after the endpoint partition in Eq.~\eqref{eq:zp-partfrac}. The charge-conjugate channel supplies the other contribution. With the common colour and luminosity factors extracted, the single-channel gluon kernels are
 \begin{equation}
   K_{g,\text{coll}}^{(q)}(x_p)
   =
@@ -1052,7 +1054,7 @@ At $\mu_F^2=Q^2$ this reproduces the standard $\overline{\text{MS}}$ polarized g
   \label{eq:Cgspin}
 \end{equation}
 The charge-conjugate antiquark Born channel contributes the same kernel, so the conventional inclusive normalization is recovered after summing both underlying Born channels.
-In the photon limit, $w_g^{u}=(1+\ell^2)/\Sigma_B$ and $\widetilde w_g^{p}=2P_\ell\,\ell/\Sigma_B$, so Eq.~\eqref{eq:realg-proj} reduces exactly to the familiar photon-only expression.
+In the photon limit $D_0=Q_\ell^2Q_q^2$, so $w_g^{u}=D_0(1+\ell^2)/\Sigma_B$ and $\widetilde w_g^{p}=2D_0P_\ell\,\ell/\Sigma_B$, so Eq.~\eqref{eq:realg-proj} reduces exactly to the familiar photon-only expression.
 
 For later reference, the real-emission kernels depend on the mapped PDFs through the ratios
 \(
@@ -1099,10 +1101,10 @@ Writing $B^{\text{pol}}(\Phi_B)$ for the polarized Born function in the POWHEG n
 \end{align}
 The real kernels $\mathcal{R}_I$ use the exact QCDC ratio of Eq.~\eqref{eq:realq-ratio} together with the exact gluon-projector decomposition of Eq.~\eqref{eq:realg-proj}: the QCDC kernel carries its single factor of $C_F$ and the mapped quark PDF ratio $f_q(x_B/x_p)/f_q(x_B)$, while the BGF remainder carries its single factor of $T_R$ and is split into an even part proportional to $f_g(x_B/x_p)/f_q(x_B)$ and an odd part proportional to $P_z\,\Delta f_g(x_B/x_p)/f_q(x_B)$.  In both channels the denominator is the Born factor built from $\mathcal{A}_{\text{born}}$. If instead one defines colour-stripped real and subtraction kernels, the corresponding channel factors $C_{\mathrm{QCDC}}=C_F$ and $C_{\mathrm{BGF}}=T_R$ must be restored outside the integral.
 
-Specifically, the QCDC numerator kernel uses the single mapped analysing power $\mathcal{A}_{\text{map}}^{(q)}$ together with the exact mapped-even ratio $r_D$ of Eq.~\eqref{eq:realq-ratio}. The BGF kernel uses the exact gluon-projector split of Eq.~\eqref{eq:realg-proj}. For the BGF odd term, Eq.~\eqref{eq:realg-pol} denotes the combined charge-conjugate $R_2+R_3$ remainder, while the kernel attached to a fixed underlying Born flavour uses the single-channel form displayed immediately above Eq.~\eqref{eq:Cgspin}, i.e.\ one half of the pair-summed odd remainder after the endpoint split of Eq.~\eqref{eq:zp-partfrac}.  In practice the subtracted real-emission integrals in Eq.~\eqref{eq:Bbar-pol} are not evaluated through a numerical local subtraction. The $z_p$ and azimuthal integrals are performed analytically channel by channel, and every singular structure of the polarized real-emission cross section is removed by a counterterm of matching spin structure: in the QCDC channel the soft and collinear subtractions are identical for the spin-independent and spin-dependent projector structures, since $\Delta P_{qq}=P_{qq}$ after the finite scheme transformation discussed at the start of this subsection, while in the BGF channel the spin-independent and spin-dependent collinear singularities are removed by the $A$ and $\Delta A$ kernels of Eqs.~\eqref{eq:A-kernel} and~\eqref{eq:DA-kernel}, respectively. Only the finite remainders displayed above therefore enter $\bar B^{\text{pol}}$, and the formal difference $\mathcal{R}_I-\mathcal{D}_I$ is implemented in closed form.
+Specifically, the QCDC numerator kernel uses the single mapped analysing power $\mathcal{A}_{\text{map}}^{(q)}$ together with the exact mapped-even ratio $r_D$ of Eq.~\eqref{eq:realq-ratio}. The BGF kernel uses the exact gluon-projector split of Eq.~\eqref{eq:realg-proj}. The BGF odd term in Eq.~\eqref{eq:realg-pol} uses the single-flavour normalization of Eq.~\eqref{eq:Cgspin}. In practice the subtracted real-emission integrals in Eq.~\eqref{eq:Bbar-pol} are not evaluated through a numerical local subtraction. The $z_p$ and azimuthal integrals are performed analytically channel by channel, and every singular structure of the polarized real-emission cross section is removed by a counterterm of matching spin structure: in the QCDC channel the soft and collinear subtractions are identical for the spin-independent and spin-dependent projector structures, since $\Delta P_{qq}=P_{qq}$ after the finite scheme transformation discussed at the start of this subsection, while in the BGF channel the spin-independent and spin-dependent collinear singularities are removed by the $A$ and $\Delta A$ kernels of Eqs.~\eqref{eq:A-kernel} and~\eqref{eq:DA-kernel}, respectively. Only the finite remainders displayed above therefore enter $\bar B^{\text{pol}}$, and the formal difference $\mathcal{R}_I-\mathcal{D}_I$ is implemented in closed form.
 
-In the generation of the hardest emission, the radiation variables are distributed according to the exact polarized ratio of the real-emission and Born cross sections, including the mapped analysing powers and the mapped denominator ratio $r_D$. The spin-averaged envelope and veto machinery of the unpolarized algorithm remains valid for this ratio: the singular endpoint factors $1/[(1-x_p)(1-z_p)]$ and $1/[z_p(1-z_p)]$ are polarization independent, and the spin dependence enters only through bounded factors, since the analysing powers obey $|\mathcal{A}|\le 2$ for physical longitudinal spin states\footnote{For $|P_\ell|,|P_q|\le1$ the Born angular structure is a convex combination of definite-helicity contributions, each of the form $c_+(1+\ell)^2+c_-(1-\ell)^2$ with $c_\pm\ge0$, so that $|\mathcal{A}|=2\,|c_+-c_-|/(c_++c_-)\le2$.} and the mapped Born-projector ratios are finite. In particular, the factorized QCDC structure $|\widetilde{\mathcal{M}}_2(r_1,\bar r_2)|^2$ maps onto the polarized Born configuration exactly, so the Born spin projectors cancel in the corresponding part of the ratio, while in the soft limit $x_p\to1$ the mapped quantities reduce to their Born values. Near zeros of the polarized PDFs, where the reconstruction of the mapped parton polarization becomes numerically delicate, the implementation clamps the polarization to the physical interval $[-1,1]$ and falls back to the Born-level analysing power for the affected veto step. No associated instability is observed in the validation samples below.
-In the unpolarized limit ($P_q\to0$), the spin-dependent projector pieces vanish and Eq.~\eqref{eq:Bbar-pol} reduces exactly to the standard \Herwig\ NLO DIS result.
+The POWHEG hardest-emission probability uses the ratio of real-emission and Born cross sections. The spin-averaged envelope and veto machinery of the unpolarized algorithm remains valid for this ratio: the singular endpoint factors $1/[(1-x_p)(1-z_p)]$ and $1/[z_p(1-z_p)]$ are polarization independent, and the spin dependence enters only through bounded factors, since the analysing powers obey $|\mathcal{A}|\le 2$ for physical longitudinal spin states\footnote{For $|P_\ell|,|P_q|\le1$ the Born angular structure is a convex combination of definite-helicity contributions, each of the form $c_+(1+\ell)^2+c_-(1-\ell)^2$ with $c_\pm\ge0$, so that $|\mathcal{A}|=2\,|c_+-c_-|/(c_++c_-)\le2$.} and the mapped Born-projector ratios are finite. In particular, the factorized QCDC structure $|\widetilde{\mathcal{M}}_2(r_1,\bar r_2)|^2$ maps onto the polarized Born configuration exactly, so the Born spin projectors cancel in the corresponding part of the ratio, while in the soft limit $x_p\to1$ the mapped quantities reduce to their Born values. Near zeros of the polarized PDFs, where the reconstruction of the mapped parton polarization becomes numerically delicate, the implementation clamps the polarization to the physical interval $[-1,1]$ and falls back to the Born-level analysing power for the affected veto step. No associated instability is observed in the validation samples below.
+For unpolarized beams ($P_\ell=P_z=0$), the spin-dependent projector pieces vanish and Eq.~\eqref{eq:Bbar-pol} reduces exactly to the standard \Herwig\ NLO DIS result.
 
 With the real-emission, virtual, and collinear NLO ingredients in place, we proceed to a comparison with the fixed-order program \POLDIS\ in the next subsection.
 
@@ -1166,13 +1168,12 @@ Wherever a reconstructed parton polarization $P_z\,\Delta f_i(x)/f_i(x)$
 enters an analysing power or a spin-density matrix, it is clamped to the
 physical interval $[-1,1]$. The clamp can act only where the polarized and
 unpolarized PDF inputs are locally inconsistent.
-As an integrated-rate-only cross-check, we also repeated the validation with the
-alternative hybrid PDF combination
+In a separate check of the integrated polarized photon-exchange rate, we
+extended the window to $49~\mathrm{GeV}^2<Q^2\leq2500~\mathrm{GeV}^2$
+at the same $y$ cuts. We compared the NNPDF combination with
 \texttt{PDF4LHC15\_nnlo\_100\_pdfas}~\cite{Butterworth:2015oua} and
-\texttt{BDSSV24-NNLO}~\cite{Borsa:2024mss}. The resulting integrated cross
-sections show comparable agreement, so we interpret the remaining residual
-offsets as compatible with residual input-level convention differences rather
-than with a substantive physics discrepancy. The polarized and unpolarized PDFs
+\texttt{BDSSV24-NNLO}~\cite{Borsa:2024mss}. The \Herwig\ and \POLDIS\
+rates differed by less than $1\%$ for each PDF combination. The polarized and unpolarized PDFs
 are still not obtained from a single simultaneous fit, so the ratio
 $\Delta f/f$ should not be interpreted as a strictly bounded event-level
 polarization variable throughout the full sampled phase space.
@@ -1181,11 +1182,11 @@ We match the electroweak and coupling inputs in the same spirit. For this
 validation setup, we use a fixed electromagnetic coupling
 $\alpha_{\mathrm{EM}}=1/137 \simeq 0.00729927$ to match the \POLDIS\
 conventions, and evaluate the photon and $Z$ fermion vertices with fixed
-Standard Model couplings. For the channels involving $Z$ exchange, we also set
-the sine-squared of the Weinberg angle to $\sin^2\theta_W=0.22164$ and the $W$
-boson mass to $m_W=80.45~\mathrm{GeV}$, matching these in \POLDIS. For QCD, the LO samples use one-loop running of the strong coupling and
-the NLO samples two-loop running, in both cases with $\alpha_s(M_Z)=0.118$
-and $M_Z = 91.1876$~GeV.
+Standard Model couplings. In both calculations we use the on-shell relation
+$\sin^2\theta_W=1-m_W^2/m_Z^2\simeq 0.22164$, with
+$m_W=80.450~\mathrm{GeV}$ and $m_Z=91.1876~\mathrm{GeV}$.
+For QCD, the LO samples use one-loop running of the strong coupling and
+the NLO samples two-loop running, in both cases with $\alpha_s(M_Z)=0.118$.
 
 
 We do not expect exact agreement with a pure fixed-order calculation, since \textsc{POWHEG}
@@ -1271,6 +1272,10 @@ $(++, +-)$ or $(--,-+)$. Tables~\ref{tab:validation-total-lo}
 and~\ref{tab:validation-total-nlo} summarize the integrated fixed-order
 comparison to \POLDIS. The quoted \Herwig\ values are taken
 directly from the extracted sample summaries, with all entries expressed in pb.
+The three neutral-current \POLDIS\ runs use common random numbers. For the
+interference we subtract the photon and pure-$Z$ contributions from the full
+result for each seed and determine the statistical uncertainty from the
+variation of this difference across the independent seeds.
 
 \begin{table}[t]
   \centering
@@ -1282,12 +1287,12 @@ directly from the extracted sample summaries, with all entries expressed in pb.
     \hline
     $\gamma$   & $\sigma_{0,\gamma}$              & $1182.89 \pm 0.01$        & $1182.92 \pm 0.05$        & $0.99997 \pm 0.00005$ \\
     $\gamma$   & $\Delta\sigma_{\gamma}$          & $37.333 \pm 0.005$        & $37.3364 \pm 0.0016$      & $0.99992 \pm 0.00014$ \\
-    $Z$        & $\sigma_{0,Z}$                   & $1.148486 \pm 0.000005$   & $1.148406 \pm 0.000072$   & $1.00007 \pm 0.00006$ \\
-    $Z$        & $\Delta\sigma_{LL,Z}$            & $0.048401 \pm 0.000005$   & $0.048398 \pm 0.000005$   & $1.00006 \pm 0.00016$ \\
-    $\gamma Z$ & $\sigma_{0,\gamma Z}$            & $1193.732 \pm 0.004$      & $1193.771 \pm 0.053$      & $0.99997 \pm 0.00005$ \\
-    $\gamma Z$ & $\Delta\sigma_{LL,\gamma Z}$     & $42.019 \pm 0.004$        & $42.0107 \pm 0.0017$      & $1.00019 \pm 0.00009$ \\
-    int.       & $\sigma_{0,\mathrm{int}}$        & $9.698 \pm 0.008$         & $9.706 \pm 0.076$         & $0.9992 \pm 0.0078$ \\
-    int.       & $\Delta\sigma_{LL,\mathrm{int}}$ & $4.637 \pm 0.006$         & $4.6258 \pm 0.0023$       & $1.0024 \pm 0.0014$ \\
+    $Z$        & $\sigma_{0,Z}$                   & $1.148486 \pm 0.000005$   & $1.148525 \pm 0.000072$   & $0.99997 \pm 0.00006$ \\
+    $Z$        & $\Delta\sigma_{LL,Z}$            & $0.048401 \pm 0.000005$   & $0.048410 \pm 0.000005$   & $0.99982 \pm 0.00016$ \\
+    $\gamma Z$ & $\sigma_{0,\gamma Z}$            & $1193.732 \pm 0.004$      & $1193.772 \pm 0.053$      & $0.99997 \pm 0.00004$ \\
+    $\gamma Z$ & $\Delta\sigma_{LL,\gamma Z}$     & $42.019 \pm 0.004$        & $42.0109 \pm 0.0017$      & $1.00019 \pm 0.00009$ \\
+    int.       & $\sigma_{0,\mathrm{int}}$        & $9.698 \pm 0.008$         & $9.70740 \pm 0.00050$         & $0.99907 \pm 0.00082$ \\
+    int.       & $\Delta\sigma_{LL,\mathrm{int}}$ & $4.637 \pm 0.006$         & $4.62601 \pm 0.00022$       & $1.0023 \pm 0.0013$ \\
     \hline
   \end{tabular*}
   \caption{Integrated LO cross sections and ratios.  The interference entries
@@ -1306,33 +1311,29 @@ directly from the extracted sample summaries, with all entries expressed in pb.
     Setup & Observable & \Herwig\ [pb] & \POLDIS\ [pb] & HW/POLDIS \\
     \hline
     $\gamma$   & $\sigma_{0,\gamma}$              & $1104.80 \pm 0.01$        & $1104.80 \pm 0.06$        & $0.99999 \pm 0.00005$ \\
-    $\gamma$   & $\Delta\sigma_{\gamma}$          & $34.454 \pm 0.005$        & $34.4513 \pm 0.0016$      & $1.00008 \pm 0.00015$ \\
-    $Z$        & $\sigma_{0,Z}$                   & $1.098113 \pm 0.000005$   & $1.098050 \pm 0.000072$   & $1.00006 \pm 0.00007$ \\
-    $Z$        & $\Delta\sigma_{LL,Z}$            & $0.044271 \pm 0.000005$   & $0.044267 \pm 0.000005$   & $1.00009 \pm 0.00017$ \\
-    $\gamma Z$ & $\sigma_{0,\gamma Z}$            & $1114.949 \pm 0.004$      & $1114.972 \pm 0.056$      & $0.99998 \pm 0.00005$ \\
-    $\gamma Z$ & $\Delta\sigma_{LL,\gamma Z}$     & $38.999 \pm 0.004$        & $38.9955 \pm 0.0017$      & $1.00010 \pm 0.00010$ \\
-    int.       & $\sigma_{0,\mathrm{int}}$        & $9.055 \pm 0.008$         & $9.071 \pm 0.079$         & $0.9982 \pm 0.0087$ \\
-    int.       & $\Delta\sigma_{LL,\mathrm{int}}$ & $4.501 \pm 0.006$         & $4.5000 \pm 0.0023$       & $1.0002 \pm 0.0015$ \\
+    $\gamma$   & $\Delta\sigma_{\gamma}$          & $34.454 \pm 0.005$        & $34.4513 \pm 0.0015$      & $1.00008 \pm 0.00015$ \\
+    $Z$        & $\sigma_{0,Z}$                   & $1.098113 \pm 0.000005$   & $1.098163 \pm 0.000072$   & $0.99995 \pm 0.00007$ \\
+    $Z$        & $\Delta\sigma_{LL,Z}$            & $0.044271 \pm 0.000005$   & $0.044278 \pm 0.000005$   & $0.99984 \pm 0.00017$ \\
+    $\gamma Z$ & $\sigma_{0,\gamma Z}$            & $1114.949 \pm 0.004$      & $1114.973 \pm 0.056$      & $0.99998 \pm 0.00005$ \\
+    $\gamma Z$ & $\Delta\sigma_{LL,\gamma Z}$     & $38.999 \pm 0.004$        & $38.9957 \pm 0.0017$      & $1.00009 \pm 0.00010$ \\
+    int.       & $\sigma_{0,\mathrm{int}}$        & $9.055 \pm 0.008$         & $9.07251 \pm 0.00049$         & $0.99806 \pm 0.00088$ \\
+    int.       & $\Delta\sigma_{LL,\mathrm{int}}$ & $4.501 \pm 0.006$         & $4.50012 \pm 0.00022$       & $1.0002 \pm 0.0014$ \\
     \hline
   \end{tabular*}
-  \caption{Integrated NLO cross sections and ratios.  The NLO values are formed
+  \caption{Integrated NLO cross sections and ratios.  The \Herwig\ NLO values are formed
   from the positive- and negative-weight samples according to
   $\sigma_h^{\mathrm{NLO}}=\sigma_h^{(+)}-\sigma_h^{(-)}$. The interference
   entries are computed from the unrounded cross sections.}
   \label{tab:validation-total-nlo}
 \end{table}
 
-The integrated
-fixed-order cross sections agree with \POLDIS\ within the quoted uncertainties
-across all neutral-current channels. For the dominant pure-photon, pure-$Z$, and full
-neutral-current cross sections, the ratios HW/POLDIS are consistent with unity
-at the permille level or better at both LO and NLO. The polarized
-combinations are likewise statistically compatible in the pure-photon and
-pure-$Z$ setups. The interference contributions remain the most
-cancellation-sensitive observables, especially in the polarized channel, but
-they also show no statistically significant tension in the present sample. We
-therefore interpret the remaining differences as compatible with the quoted
-statistical uncertainties, with small convention-level input mismatches, and with small differences in the evolution of $\alpha_s$, which is performed internally in \Herwig\ instead of using the PDF $\alpha_s$.
+For pure photon and pure $Z$ exchange and for the full neutral-current
+process, the unpolarized and double-spin ratios in
+Tables~\ref{tab:validation-total-lo} and~\ref{tab:validation-total-nlo}
+agree with unity to better than one part in a thousand at both orders.
+The interference cross sections are more sensitive to cancellations. Their
+central values agree to within $0.3\%$. In these comparisons \Herwig\ evolves
+$\alpha_s$ internally, while \POLDIS\ uses the coupling supplied by the PDFs.
 
 \paragraph{Charged-current cross section.}
 For the charged-current validation we use the same fixed cuts and compare the
@@ -1349,9 +1350,9 @@ and the double-spin combination
   \frac{\sigma_{++,W}+\sigma_{--,W}-\sigma_{+-,W}-\sigma_{-+,W}}{4}\,.
 \end{equation}
 The charged-current comparison is summarized in
-Table~\ref{tab:validation-total-cc}. The helicity-averaged and double-spin
-combinations agree with \POLDIS\ to better than permille accuracy at both LO
-and NLO, with small residual pulls.
+Table~\ref{tab:validation-total-cc}. At LO and NLO both ratios differ from
+unity by less than $2.3\times10^{-4}$. The largest deviation, in the NLO
+double-spin cross section, is $2.4$ combined statistical standard deviations.
 
 \begin{table}[!hpt]
   \centering
@@ -1361,18 +1362,17 @@ and NLO, with small residual pulls.
     \hline
     Order & Observable & \Herwig\ [pb] & \POLDIS\ [pb] & HW/POLDIS \\
     \hline
-    LO  & $\sigma_{0,W}$              & $9.00689 \pm 0.00009$ & $9.00749 \pm 0.00063$ & $0.99993 \pm 0.00007$ \\
-    LO  & $\Delta\sigma_{LL,W}$       & $2.97415 \pm 0.00009$ & $2.97434 \pm 0.00026$ & $0.99994 \pm 0.00009$ \\
-    NLO & $\sigma_{0,W}$              & $8.64411 \pm 0.00007$ & $8.64435 \pm 0.00063$ & $0.99997 \pm 0.00007$ \\
-    NLO & $\Delta\sigma_{LL,W}$       & $2.86504 \pm 0.00007$ & $2.86541 \pm 0.00026$ & $0.99987 \pm 0.00009$ \\
+    LO  & $\sigma_{0,W}$              & $9.00689 \pm 0.00009$ & $9.00830 \pm 0.00063$ & $0.99984 \pm 0.00007$ \\
+    LO  & $\Delta\sigma_{LL,W}$       & $2.97415 \pm 0.00009$ & $2.97461 \pm 0.00026$ & $0.99985 \pm 0.00009$ \\
+    NLO & $\sigma_{0,W}$              & $8.64411 \pm 0.00007$ & $8.64513 \pm 0.00063$ & $0.99988 \pm 0.00007$ \\
+    NLO & $\Delta\sigma_{LL,W}$       & $2.86504 \pm 0.00007$ & $2.86567 \pm 0.00026$ & $0.99978 \pm 0.00009$ \\
     \hline
   \end{tabular*}
   \caption{Integrated charged-current LO and NLO cross sections and ratios.
-  The NLO values are formed from the positive- and negative-weight samples
+  The \Herwig\ NLO values are formed from the positive- and negative-weight samples
   according to $\sigma_h^{\mathrm{NLO}}=\sigma_h^{(+)}-\sigma_h^{(-)}$.
-  The quoted uncertainties are statistical; those of $\sigma_{0,W}$ and
-  $\Delta\sigma_{LL,W}$ coincide because both observables are formed from the
-  same four helicity samples.}
+  The quoted uncertainties are statistical. At each order the two \Herwig\
+  observables have the same uncertainty because they use the same helicity samples.}
   \label{tab:validation-total-cc}
 \end{table}
 
@@ -1460,11 +1460,7 @@ This is most visible in the Breit-frame transverse-momentum spectrum. The
 $p_{T,1}^{B}$ distribution is a Sudakov observable: in the matched calculation
 it is generated as the transverse momentum of the hardest POWHEG emission, with
 the unresolved region suppressed by the Sudakov form factor, rather than as a
-pure fixed-order real-emission histogram. Its agreement with \POLDIS\ should
-therefore be read as a validation of the hardest-emission kernel and of its
-parton-level analysis interpretation. The fixed-order validation of the
-underlying NLO components is given separately in
-Appendix~\ref{app:standalone-fixed-order-validation}. The polarized
+pure fixed-order real-emission histogram. The polarized
 counterparts follow the same pattern, with somewhat larger bin-to-bin
 fluctuations in the regions where the helicity-difference cross section is
 smaller.
@@ -1560,9 +1556,7 @@ channels,
   \qquad\text{and}\qquad
   e\,g \to e\,q\,\bar q\,.
 \end{equation}
-We evaluate these amplitudes with the same electroweak couplings and channel
-assignments as in the validated polarized DIS matrix elements, so the spin
-information attached to the event is consistent with the underlying NLO calculation. The charged-current calculation uses the same hard-process framework, but the shower-spin study shown
+We evaluate the two tree diagrams for each channel with the physical external helicities and electroweak couplings. This spin-vertex calculation is independent of the angular kernel used to accept the emission. The charged-current calculation uses the same hard-process framework, but the shower-spin study shown
 in this subsection is restricted to the neutral-current case. In the construction
 used for the present study, the Born-level polarized DIS spin-density matrix
 provides the reference shower initialization, while the accepted real-emission
@@ -1576,9 +1570,7 @@ shower. The hardest-emission kinematics, flavour channel, and colour flow remain
 those already selected by the POWHEG event generation, and the accepted
 hard-event weights, the $\bar B$ function, and the POWHEG hardest-emission
 selection are unchanged. We use the helicity amplitudes solely to construct the
-spin-density matrix of the outgoing particles. The spin-dependent shower evolution therefore
-can affect only subleading post-hardest-emission correlations and does not alter
-the NLO accuracy of the matched hard cross section. This separation allows us
+spin-density matrix of the outgoing particles. In this comparison the three shower settings use the same hardest-emission prescription. This separation allows us
 to test whether the additional real-emission spin information produces a
 resolvable effect in shower-sensitive observables without obscuring the
 fixed-order validation of the hard process.
@@ -1594,9 +1586,7 @@ initialized from the Born-level density matrix. Here that object is replaced by
 the density matrix of the full real-emission state.
 
 \subsubsection{Validation of the Spin Correlations}
-The fixed-order comparisons discussed above validate the polarized DIS matrix
-elements and their combination into inclusive and dijet-selected cross
-sections. A separate NLO+PS validation first quantifies the effect of the
+The preceding comparisons test the integrated rates and the parton-level distributions separately. A separate NLO+PS validation first quantifies the effect of the
 Born-level polarized DIS spin-density initialization relative to a spin-disabled
 shower, and then tests whether propagating the spin information from the exact
 real-emission configuration produces a distinguishable additional effect. For
@@ -1657,13 +1647,10 @@ For ordinary differential observables we construct the double-spin asymmetry
 \end{equation}
 where, in the analysis presented here,
 \begin{equation}
-  \Delta\sigma(O)=\sigma^{++}(O)-\sigma^{+-}(O)-\sigma^{-+}(O)+\sigma^{--}(O)\;,
+  \Delta\sigma(O)=\frac{\sigma^{++}(O)-\sigma^{+-}(O)-\sigma^{-+}(O)+\sigma^{--}(O)}{4}\;,
 \end{equation}
 with the first superscript referring to the lepton helicity and the second to
-the hadron helicity, while $\sigma(O)$ is the sum of the same four helicity
-configurations. Relative to the integrated observables defined earlier, the
-common factor of $1/4$ is omitted here because it cancels identically in the
-ratio $A_{LL}$.
+the hadron helicity. Here $\sigma(O)=\sigma_0(O)$ is the average over the four helicity configurations as in Eq.~\eqref{eq:helicity-combinations}. The common factor of $1/4$ cancels in $A_{LL}$ and fixes the normalization of the absolute distributions.
 
 The first observable is the resolved-emission hardness ratio
 \begin{equation}
@@ -1789,28 +1776,27 @@ and the \textbf{Full} predictions depart visibly from \textbf{None}, showing
 that the polarized DIS Born-level spin-density initialization changes the
 showered prediction relative to a spin-disabled simulation. In the three
 displayed bins above $r_3=8/15$, \textbf{Born-Only} reduces $A_{LL}(r_3)$ by
-$4.6$--$5.5\%$ relative to \textbf{None} before hadronization and by
-$4.5$--$8.1\%$ after hadronization. The covariance-aware comparison of the full
-$r_3$ distributions does not establish a statistically significant separation
-between \textbf{Full} and \textbf{Born-Only}. The largest local excursion is in
-the post-hadronization bin $2/3<r_3<4/5$, where \textbf{Full} is $4.9\%$ above
-\textbf{Born-Only}, corresponding to $2.9$ standard deviations before any
-account of the several correlated bins and observables examined. It is not
-reproduced before hadronization and is therefore not interpreted as a robust
-separate real-emission-spin effect. The additional fourth-jet angular and
+$3.8$--$6.5\%$ relative to \textbf{None} before hadronization and by
+$5.7$--$6.5\%$ after hadronization. For the five $r_3$ bins shown in
+Fig.~\ref{fig:spincomp-pt3ratio}, a $\chi^2$ test using the bin covariance
+gives $p=0.47$ before and $p=0.62$ after hadronization for \textbf{Full}
+versus \textbf{Born-Only}. The additional fourth-jet angular and
 asymmetry observables that we examined (not shown) likewise reveal no coherent
 separation, although their lower rates limit the strength of that statement.
-For longitudinally polarized DIS in this kinematic region, the Born-level
-shower-spin initialization therefore captures the numerically relevant spin
-correlations.
 
-The polarized hard-plane azimuthal distribution in the lower row of
-Fig.~\ref{fig:spincomp-hardplane-angle} is particularly stable: within the
-Monte Carlo precision, it shows no appreciable shape separation among the
-three shower settings. This weak sensitivity is consistent with longitudinal
+Within the precision of these third-jet observables, the Born-level shower-spin
+initialization therefore accounts for the observed spin dependence of the shower.
+
+The polarized hard-plane azimuthal distributions in the lower row of
+Fig.~\ref{fig:spincomp-hardplane-angle} also distinguish \textbf{Born-Only}
+from \textbf{None} before and after hadronization. The difference persists
+when each distribution is normalized to its integral. The \textbf{Full} and
+\textbf{Born-Only} shapes are statistically compatible at both stages.
+This weak sensitivity to the additional real-emission spin information is
+consistent with longitudinal
 helicity states providing no transverse spin direction at a single branching,
 while the third-jet sample is dominated by soft radiation whose leading
-contribution is spin independent. A helicity-dependent azimuthal reshaping must
+contribution is spin independent. An azimuthal imprint of the real-emission spin density must
 therefore be transmitted through at least one subsequent non-soft branching
 and is further diluted by shower evolution, jet clustering, and hadronization.
 
@@ -1819,10 +1805,8 @@ configurations are of the expected type. Enabling the Born-seeded
 spin chain activates the azimuthally averaged branching weight of
 Eq.~\eqref{eq:Wphi}, which corrects each initial-state branching for the
 helicity dependence of the parent parton distribution through the spin
-weights of Table~\ref{tab:branch1}. This changes the amount of radiation
-rather than its azimuthal orientation: the weight survives azimuthal
-integration, its
-coefficients are of order unity across the sampled $z$ range, and its
+weights of Table~\ref{tab:branch1}. This weight survives integration over the branching azimuth.
+Its coefficients are of order unity across the sampled $z$ range, and its
 effect accumulates along the backward evolution, which probes the
 polarized distributions at successively shifted momentum fractions where
 $\Delta f/f$ varies appreciably. Enabling the chain also switches on the
@@ -1847,21 +1831,7 @@ small-$r_3$ region that dominates the
 third-jet rate is governed by soft-gluon emission, which at leading power
 is independent of the spin state of the emitters. The additional
 information in the accepted real-emission state resides mainly in the
-polarization of the emitted parton, whose azimuthal imprint on a subsequent
-branching carries the kernel coefficients of Table~\ref{tab:branch2},
-which vanish in the soft region and are sizable only for rare symmetric
-splittings. In the polarized observables the residual effect is reduced further. The
-component of the gluon polarization that can reorient subsequent radiation
-is, by parity, independent of the beam helicities and cancels in
-$\Delta\sigma$, while the component that does depend on the beam helicities
-does not affect the angular distribution of a single splitting. A
-beam-helicity-dependent azimuthal effect therefore requires at least two
-successive branchings, with longitudinal polarization offering no
-transverse spin direction ($H_{i+-}=H_{i-+}=0$) that could provide it in
-one step. Finally, only third jets
-descending from the hardest-emission parton carry the new correlation,
-which angular-ordered evolution, jet clustering, and hadronization further
-dilute.
+polarization of the emitted parton, whose azimuthal imprint on a subsequent branching depends on the channel and momentum fraction through the coefficients in Table~\ref{tab:branch2}. For longitudinal beams, $H_{i+-}=H_{i-+}=0$ removes the incoming transverse-spin terms. A gluon produced by the hard process can still carry linear polarization, and parity permits a dependence on the product of the two beam helicities. The size of the effect in the double-spin difference is therefore a numerical question. Jet clustering, radiation from other legs, and hadronization can further dilute a correlation with the hardest emission.
 
 \FloatBarrier
 \section{Summary and Outlook}\label{sec:conclusions}
@@ -1874,8 +1844,8 @@ real-emission contributions for both the QCD Compton and boson-gluon fusion
 channels, together with the virtual corrections and collinear counterterms
 needed for NLO event generation. Integrated cross sections agree with the
 fixed-order program \POLDIS\ at the permille or better level for the dominant
-channels and, within the quoted uncertainties, at the sub-percent to percent
-level for the smaller polarized interference contributions.
+channels and to within $0.3\%$ for the smaller neutral-current interference
+contributions.
 The parton-level comparison without subsequent shower evolution separates the
 accepted POWHEG real-emission kinematics from the shower-interface
 reconstruction, and provides the differential validation used for the inclusive
@@ -1888,9 +1858,9 @@ this gives a new spin-aware shower baseline for polarized DIS, and the explicit
 comparisons show that this baseline can differ from a fully spin-disabled
 simulation in third-jet-sensitive observables. We then extended the construction
 to the NLO real-emission state. By initializing the shower with the exact
-spin-density matrix of the accepted real-emission configuration, the spin
-information of the POWHEG event can be retained without modifying the accepted
-hard-event normalization or POWHEG emission choice. We introduced third-jet
+spin-density matrix of the accepted real-emission configuration, we pass the spin
+information of the POWHEG event to the shower after the hard-event weight and
+hardest emission have been selected. We introduced third-jet
 hardness observables, hard-plane third-jet azimuths, and azimuthal
 $\cos 2\phi$ moments as exploratory probes of this additional spin information
 in showered events. For the longitudinally polarized DIS setup considered here,
@@ -1898,14 +1868,8 @@ the Born-level spin-density initialization produces a visible effect in several
 third-jet-sensitive observables, while the additional spin information from the
 accepted real-emission configuration is not resolved as a robust separate
 effect within the independent-sample Monte Carlo precision of the present
-observable set. A local post-hadronization fluctuation in one hard-$r_3$ bin is
-not accompanied by a significant distribution-level separation or a coherent
-pre-hadronization counterpart.
-As discussed in Section~\ref{sec:real-emission-spin-shower}, this outcome
-is expected from the structure of the construction, in which the hardest
-emission follows the same probability law in the two settings and the residual
-correlations are soft-suppressed, kernel-suppressed for longitudinal
-polarization, and further diluted by showering, clustering, and hadronization.
+observable set.
+The two settings sample the same hardest-emission distribution. The measured difference thus probes the extra spin information for that distribution, subject to dilution from subsequent radiation and hadronization.
 
 A broader set of exclusive shower and jet observables would pin down where
 measurements are most sensitive to the Born-level spin-density initialization,
@@ -1932,9 +1896,9 @@ is the appropriate comparison for the partonic states produced by the event
 generator, but it still contains the POWHEG Sudakov organization of the real
 radiation.  We therefore performed a second validation in which the same
 neutral-current NLO ingredients are evaluated as a fixed-order calculation.  The
-calculation does not rely on the \Herwig\ event-generation machinery. We again use \POLDIS\
-as the external reference against which the resulting distributions
-are compared.
+calculation does not rely on the \Herwig\ event-generation machinery. We compare
+the resulting distributions with the same \POLDIS\ neutral-current reference
+used in Section~\ref{sec:polarizeddis}.
 
 The physics setup is identical to that used in the neutral-current validation in
 the main text.  We take $E_e=18~\mathrm{GeV}$ and $E_p=275~\mathrm{GeV}$,
@@ -1974,11 +1938,7 @@ generation is included.
 The distributions shown below mirror
 Figs.~\ref{fig:validation-partonlevel-inclusive-unpol}-%
 \ref{fig:validation-partonlevel-dijet-pol-kin}, replacing the no-shower POWHEG
-comparison by the independent fixed-order result.  The agreement with \POLDIS\
-in the inclusive, dijet-selected, unpolarized, and polarized distributions
-validates the fixed-order components used in \Herwig.  Residual differences
-with the main-text POWHEG plots therefore probe the organization of the hardest
-emission, rather than the underlying fixed-order matrix elements.
+comparison by the independent fixed-order result.
 
 \begin{figure}[!htbp]
   \centering
@@ -2070,7 +2030,7 @@ and the charged-current integrated-rate comparison.  For completeness, we show
 here the corresponding charged-current differential distributions.  The setup,
 cuts, correlated-helicity construction, and no-shower parton-level analysis are
 the same as in Section~\ref{sec:polarizeddis}. Only the exchanged boson is
-changed to the charged-current $W$ channel.  The black points show the \POLDIS\
+changed to the charged-current $W$ channel. The black points show the \POLDIS\
 NLO reference, while the red curve and band show the \Herwig\ central prediction
 and scale variation.  As in the neutral-current plots, the \Herwig\ band is the
 native POWHEG emission-scale variation described in
